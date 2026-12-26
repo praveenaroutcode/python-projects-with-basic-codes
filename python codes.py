@@ -145,7 +145,7 @@ print(R1.length,R1.breadth)
 print(R1.area())
 print(R1.perimeter())
 
-#Qs3. Make 3 student objects store them in a list and print each student's name and skills using a loop
+#Qs3. 
 class Student:
     def __init__(self,student_1,student_2,student_3):
         self.student_1=student_1
